@@ -16,9 +16,16 @@ from typing import Optional, List, Tuple
 # ============================================================
 _FONT_PATH = None
 for _fp in [
+    # Windows
     r"C:\Windows\Fonts\msyh.ttc",
     r"C:\Windows\Fonts\simhei.ttf",
     r"C:\Windows\Fonts\msyhbd.ttc",
+    # Linux / Streamlit Cloud (fonts-noto-cjk)
+    "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",
+    "/usr/share/fonts/truetype/noto/NotoSansCJK-Regular.ttc",
+    "/usr/share/fonts/opentype/noto/NotoSansSC-Regular.otf",
+    # macOS
+    "/System/Library/Fonts/PingFang.ttc",
 ]:
     if os.path.exists(_fp):
         _FONT_PATH = _fp
